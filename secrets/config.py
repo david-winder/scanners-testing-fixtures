@@ -38,3 +38,5 @@ def get_config():
         "db_url": DATABASE_URL,
     }
 
+#4
+BCE_64526=AKIAIOSFODNN7EXAMPLEXE
