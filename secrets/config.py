@@ -37,3 +37,5 @@ def get_config():
         "aws_secret": AWS_SECRET_ACCESS_KEY,
         "db_url": DATABASE_URL,
     }
+#3
+BCE_64526=AKIAIOSFODNN7EXAMPLEXE
